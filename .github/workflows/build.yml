@@ -1,5 +1,5 @@
 [app]
-title = Ninja_Vs_Yaka
+title = Ninja Vs Yaka
 package.name = ninjavsyaka
 package.domain = org.yaka34
 source.dir = .
